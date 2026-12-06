@@ -1,2 +1,3 @@
-# Dmoon228.github.io
-Published BLACK core website
+# BLACK core
+
+Public browser build for the BLACK core website.

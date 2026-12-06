@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /workspace
+Disallow: /en/workspace
+Disallow: /ru/workspace
+
+Sitemap: https://dmoon228.github.io/sitemap.xml
